@@ -1,1 +1,1 @@
-[详解](https://github.com/chanjarster/activiti-learn.wiki.git)
+[详解](https://github.com/chanjarster/activiti-learn/wiki)
